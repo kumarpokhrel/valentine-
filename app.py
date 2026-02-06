@@ -247,9 +247,9 @@ st.subheader("📸 Our Memories")
 cols = st.columns(3)
 
 photos = [
-    ("photos/photo1.jpg", "Our favorite moment ❤️"),
-    ("photos/photo2.jpg", " Your smile💕"),
-    ("photos/photo3.jpg", "Forever us 🌹")
+    ("photo1.jpg", "Our favorite moment ❤️"),
+    ("photo2.jpg", " Your smile💕"),
+    ("photo3.jpg", "Forever us 🌹")
 ]
 
 for col, (path, caption) in zip(cols, photos):
@@ -257,4 +257,5 @@ for col, (path, caption) in zip(cols, photos):
         st.image(path, caption=caption, use_container_width=True)
 
 # Footer
+
 st.markdown('<div class="footer">Made with ❤️ especially for you</div>', unsafe_allow_html=True)
